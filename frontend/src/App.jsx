@@ -158,7 +158,7 @@ const App = () => {
       <section className="hero-panel">
         <div>
           <p className="eyebrow">PPE monitor</p>
-          <h1>Prosty podglad detekcji kaskow i kamizelek</h1>
+          <h1>Industrial PPE Vision (YOLOv8)</h1>
           <p className="hero-copy">
             Jedno miejsce do wrzucenia zdjecia, sprawdzenia naruszen i szybkiego podgladu,
             czy system wykryl osobe bez kasku albo bez kamizelki.
