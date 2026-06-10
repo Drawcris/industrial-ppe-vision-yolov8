@@ -1,0 +1,22 @@
+# Python / Backend
+backend/__pycache__/
+backend/venv/
+backend/.env
+backend/runs/
+backend/ppe-dataset/
+backend/uploads/
+backend/*.pt
+backend/*.log
+backend/status.json
+*.pyc
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+npm-debug.log
+yarn-error.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+path: C:\Users\sirwo\Desktop\ITWP\backend\ppe-dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 3
+names:
+  0: helmet
+  1: head
+  2: vest
